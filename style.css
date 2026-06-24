@@ -1,0 +1,59 @@
+body{
+    background-color: wheat;
+}
+footer{
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+}
+.sec{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    text-align: justify;
+    margin: auto;
+}
+form label {
+ display: block;
+ margin-top: 12px;
+ font-weight: bold;
+}
+#year label{
+    display: inline;
+}
+h2{
+    border: 4px;
+    border-radius: 4px;
+    border-style: solid;
+    border-color: maroon;
+    text-align: center;
+    background-color: darkcyan;
+    padding: auto;
+}
+h1{
+    text-decoration: underline overline maroon;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+table{
+    border: 0px;
+    margin: auto;
+}
+tr{
+    text-align: center;
+    background-color: darksalmon;
+}
+img{
+    display: block;
+    margin: auto;
+}
+input{
+    background-color: blanchedalmond;
+    border-color: brown;
+}
+textarea{
+    background-color:blanchedalmond ;
+    border-color: brown;
+}
+#button{
+    background-color: grey;
+}
